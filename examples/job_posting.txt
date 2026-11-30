@@ -1,0 +1,18 @@
+Associate Software Engineer (Backend) - Lahore
+
+We are looking for an Associate Software Engineer to join our backend team.
+
+Responsibilities:
+- Build and maintain REST APIs in Python
+- Write unit tests and take part in code reviews
+- Work with the DevOps team on Docker-based deployments
+
+Requirements:
+- BS in Computer Science or a related field
+- 0-1 years of experience with Python and SQL
+- Familiarity with FastAPI or Django
+- Understanding of Git and Linux
+- Experience with AWS is a plus
+- Knowledge of Redis is a plus
+
+Salary: PKR 80,000 - 110,000 per month

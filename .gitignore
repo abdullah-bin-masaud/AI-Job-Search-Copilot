@@ -1,0 +1,6 @@
+.env
+out/
+profile.json
+my_profile.json
+__pycache__/
+.pytest_cache/

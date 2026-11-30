@@ -1,0 +1,38 @@
+{
+ "job": {
+  "title": "Associate Software Engineer",
+  "company": "Example Tech"
+ },
+ "ats": {
+  "score": 80,
+  "matched": [
+   "Python",
+   "REST API",
+   "Unit Testing",
+   "Docker",
+   "SQL",
+   "FastAPI",
+   "Git",
+   "Linux"
+  ],
+  "missing_must": [
+   "Django"
+  ],
+  "missing_nice": [
+   "AWS",
+   "Redis"
+  ],
+  "missing": [
+   "Django",
+   "AWS",
+   "Redis"
+  ],
+  "years": 0,
+  "degree": true,
+  "verdict": "strong"
+ },
+ "mode": "ai",
+ "summary": "Ayesha Example is a Software Engineering Intern with a BS in Computer Science from Example University. Experienced in Python, FastAPI, PostgreSQL, SQL, REST APIs, Git, Docker, and unit testing with pytest. Built 6 REST API endpoints, containerised services with Docker, and set up GitHub Actions pipelines.",
+ "cover_letter": "Dear Hiring Manager,\n\nI am writing to apply for the Associate Software Engineer position at Example Tech. I hold a BS in Computer Science from Example University and have hands-on experience building backend systems using Python, FastAPI, and PostgreSQL.\n\nDuring my Software Engineering Intern role at Example Labs, I built 6 REST API endpoints in FastAPI with PostgreSQL and pytest tests, containerised the service with Docker, and set up a GitHub Actions test pipeline. Additionally, my personal projects include a Library Management API featuring JWT login, search and borrowing rules, and 40 pytest tests, as well as a Sales Dashboard utilising Python, Pandas, and SQL to clean 50k sales rows and generate weekly reports.\n\nMy technical skill set covers Python, SQL, PostgreSQL, FastAPI, Flask, REST API, Git, Docker, Pandas, Linux, Unit Testing, and Pytest. I am well-prepared to contribute to building and maintaining REST APIs, writing unit tests, and working with Docker-based deployments.\n\nThank you for considering my application.\n\nSincerely,\nAyesha Example",
+ "violations": []
+}

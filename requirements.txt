@@ -1,0 +1,2 @@
+# The core needs only the Python standard library. Tests:
+pytest>=8.0

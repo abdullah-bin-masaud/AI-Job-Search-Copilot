@@ -1,0 +1,20 @@
+{
+  "_note": "Fictional example candidate. Copy this file and replace everything with your own true details.",
+  "personal": {"name": "Ayesha Example", "location": "Lahore, Pakistan", "email": "ayesha@example.com"},
+  "summaries": {"default": "Computer Science graduate who builds Python back-ends and data tools."},
+  "skills": ["Python", "SQL", "PostgreSQL", "FastAPI", "Flask", "REST API", "Git", "Docker", "Pandas", "Linux",
+             "Unit Testing", "Pytest", "JavaScript", "HTML", "CSS"],
+  "experience": [
+    {"id": "intern1", "title": "Software Engineering Intern", "org": "Example Labs", "dates": "Jun 2025 - Aug 2025",
+     "bullets": ["Built 6 REST API endpoints in FastAPI with PostgreSQL and pytest tests",
+                 "Containerised the service with Docker and set up a GitHub Actions test pipeline"]}
+  ],
+  "projects": [
+    {"id": "p1", "name": "Library Management API", "tech": "Python, FastAPI, PostgreSQL, Docker",
+     "bullets": ["JWT login, search and borrowing rules; 40 pytest tests"]},
+    {"id": "p2", "name": "Sales Dashboard", "tech": "Python, Pandas, SQL",
+     "bullets": ["Cleaned 50k sales rows and built weekly reports"]}
+  ],
+  "education": [{"degree": "BS Computer Science", "school": "Example University", "dates": "2021 - 2025"}],
+  "certifications": []
+}
