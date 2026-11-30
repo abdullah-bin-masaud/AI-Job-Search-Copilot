@@ -13,7 +13,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt
       - run: pytest -q
-      - name: CLI smoke test (offline: template mode)
+      - name: "CLI smoke test (offline, template mode)"
         run: |
           python -m jobcopilot match --profile examples/profile.example.json --job examples/job_posting.txt
           python -m jobcopilot tailor --profile examples/profile.example.json --job examples/job_posting.txt --title "Associate Software Engineer" --company "Example Tech"
